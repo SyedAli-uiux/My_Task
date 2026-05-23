@@ -1,0 +1,175 @@
+.work-section {
+            width: 100%;
+            height: 100vh;
+            padding: 70px 90px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 70px;
+            overflow: hidden;
+            position: relative;
+            background:linear-gradient(135deg, #2323c8 0%, #04044d 45%, #000028 100%);
+        }
+
+        .left-content {
+            width: 45%;
+            color: #fff;
+        }
+
+        .left-content h5 {
+            font-size: 16px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            color: #e5e5e5;
+        }
+
+        .left-content h1 {
+            font-size: 58px;
+            line-height: 1.1;
+            font-weight: 500;
+            margin-bottom: 25px;
+        }
+
+        .left-content p {
+            font-size: 17px;
+            line-height: 1.7;
+            color: #d7d7d7;
+            max-width: 550px;
+            margin-bottom: 35px;
+        }
+
+
+        .learn-btn1 {
+            width: 175px;
+            height: 56px;
+            border: none;
+            outline: none;
+            background: #fff;
+            color: #1111b5;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .arrow-icon {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #1111b5;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .arrow-icon i {
+            font-size: 10px;
+        }
+
+        .right-content {
+            width: 42%;
+            height: 790px;
+            overflow-y: auto;
+            padding-right: 10px;
+            padding-top: 150px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        .right-content::-webkit-scrollbar {
+            display: none;
+        }
+
+        .step-card {
+            background: #f4f4f4;
+            border-radius: 18px;
+            padding:  20px;
+            /* min-height: 180px; */
+            flex-shrink: 0;
+            box-shadow:
+                0 10px 30px rgba(255, 255, 255, 0.10),
+                0 12px 35px rgba(0, 0, 0, 0.30);
+        }
+
+
+        .top-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            background: #d9d9d9;
+            margin-bottom: 20px;
+        }
+
+        .step-card h2 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #111;
+            margin-bottom: 15px;
+        }
+
+        .step-card p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #8c8c8c;
+        }
+
+        @media(max-width:992px) {
+
+            .work-section {
+                height: auto;
+                flex-direction: column;
+                padding: 60px 30px;
+            }
+
+            .left-content,
+            .right-content {
+                width: 100%;
+            }
+
+            .left-content h1 {
+                font-size: 45px;
+            }
+
+            .right-content {
+                height: 500px;
+            }
+        }
+
+        @media(max-width:576px) {
+
+            .work-section {
+                padding: 40px 20px;
+            }
+
+            .left-content h1 {
+                font-size: 34px;
+            }
+
+            .left-content p {
+                font-size: 15px;
+            }
+
+            .step-card h2 {
+                font-size: 24px;
+            }
+
+            .step-card p {
+                font-size: 14px;
+            }
+
+            .learn-btn1 {
+                width: 155px;
+                height: 50px;
+                font-size: 15px;
+            }
+        }

@@ -1,0 +1,187 @@
+.journey-section{
+      width:100%;
+      padding:50px;
+      background:#ececec;
+    }
+
+    .journey-container{
+      max-width:1280px;
+      /* margin:auto; */
+      display:flex;
+      align-items:flex-start;
+      gap: 80px;
+    }
+
+    /* LEFT IMAGE */
+
+    .journey-image{
+      width:550px;
+      flex-shrink:0;
+    }
+
+    .journey-image img{
+      width:100%;
+      height:750px;
+      object-fit:cover;
+      border-radius:16px;
+      display:block;
+    }
+
+    /* RIGHT CONTENT */
+
+    .journey-content{
+      flex:1;
+      /* padding-top:10px; */
+    }
+
+    .journey-content h2{
+      font-size:56px;
+      line-height:1.08;
+      font-weight:500;
+      color:#111;
+      letter-spacing:-1.5px;
+      /* margin-bottom:2px; */
+      max-width:580px;
+    }
+
+    .journey-content .description{
+      font-size:18px;
+      line-height:1.8;
+      color:#9b9b9b;
+      max-width:650px;
+      margin-bottom:25px;
+      font-weight:400;
+    }
+
+    /* FEATURES */
+
+    .feature-grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:50px 20px;
+      margin-bottom:45px;
+    }
+
+    .feature-item{
+      display:flex;
+      align-items:flex-start;
+      gap:18px;
+    }
+
+    .feature-icon{
+      width:52px;
+      height:52px;
+      min-width:52px;
+      border-radius:12px;
+      background:#d9d9d9;
+    }
+
+    .feature-text h4{
+      font-size:30px;
+      line-height:1.2;
+      font-weight:600;
+      color:#111;
+      margin-bottom:12px;
+    }
+
+    .feature-text p{
+      font-size:17px;
+      line-height:1.75;
+      color:#9b9b9b;
+      font-weight:400;
+      max-width:300px;
+    }
+
+    /* BUTTON */
+
+    .learn-btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      background:#1236d8;
+      color:#fff;
+      text-decoration:none;
+      height:68px;
+      padding:0 34px;
+      border-radius:6px;
+      font-size:22px;
+      font-weight:600;
+      transition:0.3s ease;
+    }
+
+
+    .learn-btn .icon-box{
+      width:28px;
+      height:28px;
+      border-radius:50%;
+      background:#1236d8;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+    }
+
+    .learn-btn .icon-box img{
+      width:14px;
+      height:14px;
+      object-fit:contain;
+      display:block;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:1100px){
+
+      .journey-container{
+        flex-direction:column;
+      }
+
+      .journey-image{
+        width:100%;
+      }
+
+      .journey-image img{
+        height:520px;
+      }
+
+      .journey-content h2{
+        font-size:46px;
+      }
+
+    }
+
+    @media(max-width:768px){
+
+      .journey-section{
+        padding:50px 24px;
+      }
+
+      .feature-grid{
+        grid-template-columns:1fr;
+        gap:35px;
+      }
+
+      .journey-content h2{
+        font-size:38px;
+      }
+
+      .journey-content .description{
+        font-size:16px;
+      }
+
+      .feature-text h4{
+        font-size:24px;
+      }
+
+      .feature-text p{
+        font-size:15px;
+      }
+
+      .learn-btn{
+        height:58px;
+        font-size:18px;
+        padding:0 24px;
+      }
+
+    }
