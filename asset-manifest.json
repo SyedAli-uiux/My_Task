@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/My_Task/static/css/main.1962b2eb.css",
+    "main.js": "/My_Task/static/js/main.887bd291.js",
+    "static/js/453.80010df2.chunk.js": "/My_Task/static/js/453.80010df2.chunk.js",
+    "static/media/making-img.png": "/My_Task/static/media/making-img.a7b8211142a380274084.png",
+    "static/media/grid-3.png": "/My_Task/static/media/grid-3.37bf592a321e9257f312.png",
+    "static/media/grid-2.png": "/My_Task/static/media/grid-2.12f8b4fdc0e32fc605b5.png",
+    "static/media/banner-img.jpg": "/My_Task/static/media/banner-img.8d8240b3356e713fc219.jpg",
+    "static/media/types-wheel.png": "/My_Task/static/media/types-wheel.5ada762fdd8a7a517e30.png",
+    "static/media/about-mobile.png": "/My_Task/static/media/about-mobile.53e9980fd42f644ffe02.png",
+    "static/media/grid-1.jpg": "/My_Task/static/media/grid-1.16c1ede5f6731cb9f0e4.jpg",
+    "static/media/heading-img.jpg": "/My_Task/static/media/heading-img.abfb6ee7006cbd9a5b47.jpg",
+    "static/media/logo.png": "/My_Task/static/media/logo.d938e59ef73181799c05.png",
+    "index.html": "/My_Task/index.html",
+    "main.1962b2eb.css.map": "/My_Task/static/css/main.1962b2eb.css.map",
+    "main.887bd291.js.map": "/My_Task/static/js/main.887bd291.js.map",
+    "453.80010df2.chunk.js.map": "/My_Task/static/js/453.80010df2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1962b2eb.css",
+    "static/js/main.887bd291.js"
+  ]
+}
